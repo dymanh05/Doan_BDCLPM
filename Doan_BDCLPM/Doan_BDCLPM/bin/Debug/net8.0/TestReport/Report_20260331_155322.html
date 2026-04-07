@@ -1,0 +1,1720 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+ <title>Doan BDCLPM Test Report</title>
+ <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/commons/img/logo.png">
+ <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/css/spark-style.css" rel="stylesheet" />
+ <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@78fa5a2421587b8228150e93142e5ba97178e85b/spark/js/jsontree.js"></script>
+ <style></style>
+</head>
+<body class="spa  standard">
+ <div class="app">
+  <div class="layout">
+   <div class="header navbar">
+ <div class="vheader">
+  <div class="nav-logo">
+   <a href="#">
+	 <div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c43b89d03a7c43dae8bb8f0f078bad1997af6b3b/commons/img/logo.png')"></div>
+   </a>
+  </div>
+  <ul class="nav-left">
+   <li class="search-box">
+	<a class="search-toggle" href="#"><i class="search-icon fa fa-search"></i><i class="search-icon-close fa fa-close"></i></a>
+   </li>
+   <li class="search-input">
+    <input id="search-tests" class="form-control" type="text" placeholder="Search...">
+   </li>
+  </ul>
+  <ul class="nav-right">
+   <li class="m-r-10"><a href="#"><span class="badge badge-primary">Automation Test Report</span></a></li>
+   <li class="m-r-10">
+    <a href="#"><span class="badge badge-primary">03/31/2026 3:53:22 PM</span></a>
+   </li>
+  </ul>
+ </div>
+</div>
+   <div class="side-nav">
+ <div class="side-nav-inner">
+  <ul class="side-nav-menu">
+   <li class="nav-item dropdown" onclick="toggleView('test-view')">
+    <a id="nav-test" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-list"></i></span>
+    </a>
+   </li>
+   <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+    <a id="nav-dashboard" class="dropdown-toggle" href="#">
+     <span class="ico"><i class="fa fa-bar-chart"></i></span>
+    </a>
+   </li>
+  </ul>
+ </div>
+</div>
+
+   <div class="vcontainer">
+    <div class="main-content">
+     
+
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+      <ul class="tools pull-left">
+        <li><a href="#"><span class="font-size-14">Tests</span></a></li>
+      </ul>
+      <ul class="tools text-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+          <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+ <a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>  <a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>             <div class="dropdown-divider"></div>
+            <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item" status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC01] Đặt hàng COD chuẩn</p>
+            <p class="text-sm">
+              <span>3:53:22 PM</span> / <span>5837.33 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC01] Đặt hàng COD chuẩn</h5>
+                  <span class='badge badge-success'>03/31/2026 3:53:22 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:53:28 PM</span>
+                  <span class='badge badge-default'>5837.33 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:22</td>
+        <td>
+DiaChi='123 Quận 1, HCM' | Payment='1' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:24</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:26</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:28</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:28</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:53:28</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC02] Đặt hàng chuyển khoản chuẩn</p>
+            <p class="text-sm">
+              <span>3:53:35 PM</span> / <span>5642.24 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC02] Đặt hàng chuyển khoản chuẩn</h5>
+                  <span class='badge badge-success'>03/31/2026 3:53:35 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:53:41 PM</span>
+                  <span class='badge badge-default'>5642.24 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:35</td>
+        <td>
+DiaChi='456 Bình Thạnh, HCM' | Payment='2' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:37</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:39</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:40</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:41</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:53:41</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC03] Địa chỉ có dấu tiếng Việt</p>
+            <p class="text-sm">
+              <span>3:53:43 PM</span> / <span>5946.86 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC03] Địa chỉ có dấu tiếng Việt</h5>
+                  <span class='badge badge-success'>03/31/2026 3:53:43 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:53:49 PM</span>
+                  <span class='badge badge-default'>5946.86 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:43</td>
+        <td>
+DiaChi='Đường Võ Văn Kiệt, P. Cầu Kho' | Payment='1' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:44</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:47</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:48</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:49</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:53:49</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC04] Địa chỉ dài gần 100 ký tự</p>
+            <p class="text-sm">
+              <span>3:53:51 PM</span> / <span>5702.96 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC04] Địa chỉ dài gần 100 ký tự</h5>
+                  <span class='badge badge-success'>03/31/2026 3:53:51 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:53:57 PM</span>
+                  <span class='badge badge-default'>5702.96 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:51</td>
+        <td>
+DiaChi='To 10 Ap 5 Xa Tan Kien Huyen Binh Chanh Thanh Pho Ho Chi Minh VN' | Payment='1' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:52</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:54</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:56</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:57</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:53:57</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC05] Địa chỉ có số nhà xuyệt /</p>
+            <p class="text-sm">
+              <span>3:53:59 PM</span> / <span>5662.02 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC05] Địa chỉ có số nhà xuyệt /</h5>
+                  <span class='badge badge-success'>03/31/2026 3:53:59 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:54:04 PM</span>
+                  <span class='badge badge-default'>5662.02 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:53:59</td>
+        <td>
+DiaChi='123/45/6 Đường số 7, Q1' | Payment='1' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:00</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:02</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:04</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:04</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:54:04</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC06] Địa chỉ có gạch ngang</p>
+            <p class="text-sm">
+              <span>3:54:06 PM</span> / <span>5699.09 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC06] Địa chỉ có gạch ngang</h5>
+                  <span class='badge badge-success'>03/31/2026 3:54:06 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:54:12 PM</span>
+                  <span class='badge badge-default'>5699.09 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:06</td>
+        <td>
+DiaChi='12-14 Nguyễn Huệ, Q1, HCM' | Payment='1' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:08</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:10</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:12</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:12</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:54:12</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC07] Địa chỉ đủ ngắn nhưng hợp lệ</p>
+            <p class="text-sm">
+              <span>3:54:14 PM</span> / <span>5791.79 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC07] Địa chỉ đủ ngắn nhưng hợp lệ</h5>
+                  <span class='badge badge-success'>03/31/2026 3:54:14 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:54:20 PM</span>
+                  <span class='badge badge-default'>5791.79 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:14</td>
+        <td>
+DiaChi='99 Quận 7 HCM' | Payment='1' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:16</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:18</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:19</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:20</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:54:20</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC08] Địa chỉ có dấu phẩy và chấm</p>
+            <p class="text-sm">
+              <span>3:54:22 PM</span> / <span>5623.18 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC08] Địa chỉ có dấu phẩy và chấm</h5>
+                  <span class='badge badge-success'>03/31/2026 3:54:22 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:54:28 PM</span>
+                  <span class='badge badge-default'>5623.18 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:22</td>
+        <td>
+DiaChi='Số 5, Đường 3/2, P.10, Q.10' | Payment='1' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:24</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:26</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:27</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:28</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:54:28</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC09] Địa chỉ hỗn hợp chữ số ký tự</p>
+            <p class="text-sm">
+              <span>3:54:30 PM</span> / <span>5688.91 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC09] Địa chỉ hỗn hợp chữ số ký tự</h5>
+                  <span class='badge badge-success'>03/31/2026 3:54:30 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:54:36 PM</span>
+                  <span class='badge badge-default'>5688.91 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:30</td>
+        <td>
+DiaChi='Tầng 3, Tòa nhà ABC, 100 Lê Lợi' | Payment='2' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:31</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:33</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:35</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:36</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:54:36</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC10] Địa chỉ đúng 100 ký tự (đúng giới hạn)</p>
+            <p class="text-sm">
+              <span>3:54:38 PM</span> / <span>5701.63 ms</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-pass">[TC10] Địa chỉ đúng 100 ký tự (đúng giới hạn)</h5>
+                  <span class='badge badge-success'>03/31/2026 3:54:38 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:54:43 PM</span>
+                  <span class='badge badge-default'>5701.63 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:38</td>
+        <td>
+DiaChi='123 Duong Nguyen Hue Quan 1 Thanh Pho Ho Chi Minh Viet Nam Dia Chi Day' | Payment='1' | Expect='Success'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:39</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:41</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:43</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:43</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>Mar 31, 2026 15:54:43</td>
+        <td>
+Đặt hàng thành công — redirect về /Donhangs/Details/        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC11] Địa chỉ rỗng — phải báo lỗi</p>
+            <p class="text-sm">
+              <span>3:54:45 PM</span> / <span>17944.07 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC11] Địa chỉ rỗng — phải báo lỗi</h5>
+                  <span class='badge badge-success'>03/31/2026 3:54:45 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:55:03 PM</span>
+                  <span class='badge badge-default'>17944.07 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:45</td>
+        <td>
+DiaChi='' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:47</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:49</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:51</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:54:52</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:55:03</td>
+        <td>
+ASSERT FAIL:   [TC11] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC12] Địa chỉ toàn dấu cách</p>
+            <p class="text-sm">
+              <span>3:55:06 PM</span> / <span>17352.31 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC12] Địa chỉ toàn dấu cách</h5>
+                  <span class='badge badge-success'>03/31/2026 3:55:06 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:55:23 PM</span>
+                  <span class='badge badge-default'>17352.31 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:06</td>
+        <td>
+DiaChi='     ' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:07</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:09</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:11</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:11</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:55:23</td>
+        <td>
+ASSERT FAIL:   [TC12] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC13] Địa chỉ 1 ký tự (quá ngắn)</p>
+            <p class="text-sm">
+              <span>3:55:25 PM</span> / <span>17180.9 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC13] Địa chỉ 1 ký tự (quá ngắn)</h5>
+                  <span class='badge badge-success'>03/31/2026 3:55:25 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:55:42 PM</span>
+                  <span class='badge badge-default'>17180.9 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:25</td>
+        <td>
+DiaChi='H' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:27</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:29</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:30</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:31</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:55:42</td>
+        <td>
+ASSERT FAIL:   [TC13] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC14] Địa chỉ vượt 100 ký tự (giới hạn NVARCHAR(100))</p>
+            <p class="text-sm">
+              <span>3:55:45 PM</span> / <span>17415.41 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC14] Địa chỉ vượt 100 ký tự (giới hạn NVARCHAR(100))</h5>
+                  <span class='badge badge-success'>03/31/2026 3:55:45 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:56:02 PM</span>
+                  <span class='badge badge-default'>17415.41 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:45</td>
+        <td>
+DiaChi='AAAAABBBBBCCCCCDDDDDEEEEEAAAAABBBBBCCCCCDDDDDEEEEEAAAAABBBBBCCCCCDDDDDEEEEEAAAAABBBBBCCCCCDDDDDEEEEE11' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:46</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:48</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:50</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:55:50</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:56:02</td>
+        <td>
+ASSERT FAIL:   [TC14] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="15"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC15] Địa chỉ XSS script</p>
+            <p class="text-sm">
+              <span>3:56:04 PM</span> / <span>17121.81 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC15] Địa chỉ XSS script</h5>
+                  <span class='badge badge-success'>03/31/2026 3:56:04 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:56:21 PM</span>
+                  <span class='badge badge-default'>17121.81 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:04</td>
+        <td>
+DiaChi='<script>alert(1)</script>' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:06</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:08</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:09</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:10</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:56:21</td>
+        <td>
+ASSERT FAIL:   [TC15] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="16"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC16] Địa chỉ toàn ký tự đặc biệt</p>
+            <p class="text-sm">
+              <span>3:56:24 PM</span> / <span>17168.33 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC16] Địa chỉ toàn ký tự đặc biệt</h5>
+                  <span class='badge badge-success'>03/31/2026 3:56:24 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:56:41 PM</span>
+                  <span class='badge badge-default'>17168.33 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:24</td>
+        <td>
+DiaChi='!@#$%^&*()' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:25</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:27</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:29</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:29</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:56:41</td>
+        <td>
+ASSERT FAIL:   [TC16] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="17"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC17] Địa chỉ toàn số</p>
+            <p class="text-sm">
+              <span>3:56:43 PM</span> / <span>17226.74 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC17] Địa chỉ toàn số</h5>
+                  <span class='badge badge-success'>03/31/2026 3:56:43 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:57:00 PM</span>
+                  <span class='badge badge-default'>17226.74 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:43</td>
+        <td>
+DiaChi='123456789' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:44</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:46</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:48</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:56:49</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:57:00</td>
+        <td>
+ASSERT FAIL:   [TC17] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="18"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC18] Địa chỉ chứa emoji</p>
+            <p class="text-sm">
+              <span>3:57:02 PM</span> / <span>5260.49 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC18] Địa chỉ chứa emoji</h5>
+                  <span class='badge badge-success'>03/31/2026 3:57:02 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:57:08 PM</span>
+                  <span class='badge badge-default'>5260.49 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:02</td>
+        <td>
+DiaChi='123 Q1 😊' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:04</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:06</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:08</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:57:08</td>
+        <td>
+EXCEPTION [UnknownErrorException]: unknown error: ChromeDriver only supports characters in the BMP
+  (Session info: chrome=146.0.7680.165)        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="19"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC19] Địa chỉ SQL Injection</p>
+            <p class="text-sm">
+              <span>3:57:10 PM</span> / <span>17274.69 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC19] Địa chỉ SQL Injection</h5>
+                  <span class='badge badge-success'>03/31/2026 3:57:10 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:57:27 PM</span>
+                  <span class='badge badge-default'>17274.69 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:10</td>
+        <td>
+DiaChi='' OR '1'='1' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:11</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:13</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:15</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:16</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:57:27</td>
+        <td>
+ASSERT FAIL:   [TC19] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+        <li class="test-item" status="fail" test-id="20"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">[TC20] Địa chỉ chỉ tên tỉnh quá ngắn</p>
+            <p class="text-sm">
+              <span>3:57:29 PM</span> / <span>17233.44 ms</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+            <div class="detail-head">
+              <div class="p-v-10">
+                <div class="info">
+                  <h5 class="test-status text-fail">[TC20] Địa chỉ chỉ tên tỉnh quá ngắn</h5>
+                  <span class='badge badge-success'>03/31/2026 3:57:29 PM</span>
+                  <span class='badge badge-danger'>03/31/2026 3:57:46 PM</span>
+                  <span class='badge badge-default'>17233.44 ms</span>
+                  &middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+                  <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+                  <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+                  <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+                </div>
+              </div>
+            </div>
+
+
+<div class="detail-body mt-4">
+
+
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:29</td>
+        <td>
+DiaChi='HCM' | Payment='1' | Expect='Error'        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:31</td>
+        <td>
+Đăng nhập thành công        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:33</td>
+        <td>
+Đã thêm sản phẩm vào giỏ (MaSP=1)        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:34</td>
+        <td>
+Đang ở trang thanh toán        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>Mar 31, 2026 15:57:35</td>
+        <td>
+Đã nhập thông tin và nhấn Đặt hàng ngay        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>Mar 31, 2026 15:57:46</td>
+        <td>
+ASSERT FAIL:   [TC20] Kỳ vọng LỖI nhưng URL là: https://localhost:44373/Donhangs
+  Expected: True
+  But was:  False
+        </td>
+      </tr>
+  </tbody>
+</table></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="test-content scrollable">
+    <div class="test-content-tools">
+      <ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+    </div>
+    <div class="test-content-detail"><div class="detail-body"></div></div>
+  </div>
+</div>
+
+     
+
+<div class="container-fluid p-4 view dashboard-view">
+  <div class="row">
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Started</p>
+          <h3>03/31/2026 3:53:22 PM</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0">Ended</p>
+          <h3>03/31/2026 3:57:47 PM</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-pass">Tests Passed</p>
+          <h3>10</h3>
+      </div></div>
+    </div>
+    <div class="col-md-3">
+      <div class="card"><div class="card-body">
+          <p class="m-b-0 text-fail">Tests Failed</p>
+          <h3>10</h3>
+      </div></div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Tests</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='parent-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='0%'>
+            <b>10</b> tests passed
+            </small>
+          </div>
+          <div>
+            <small data-tooltip='0%'><b>10</b> tests failed, 
+            <b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-header">
+          <h6 class="card-title">Log events</h6>
+        </div>
+        <div class="card-body">
+          <div class="">
+            <canvas id='events-analysis' width='115' height='90'></canvas>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div><small data-tooltip='0%'><b>10</b> events passed</small></div>
+          <div>
+            <small data-tooltip='0%'><b>10</b> events failed, 
+            <b data-tooltip='%'>99</b> others
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row"><div class="col-md-12">
+    <div class="card"><div class="card-header"><p>Timeline</p></div>
+      <div class="card-body pt-0"><div>
+        <canvas id="timeline" height="120"></canvas>
+      </div></div>
+    </div>
+  </div></div>
+  <script>
+	var timeline = { "[TC01] Đặt hàng COD chuẩn":5837.3293,"[TC02] Đặt hàng chuyển khoản chuẩn":5642.2375,"[TC03] Địa chỉ có dấu tiếng Việt":5946.8618,"[TC04] Địa chỉ dài gần 100 ký tự":5702.957,"[TC05] Địa chỉ có số nhà xuyệt /":5662.0157,"[TC06] Địa chỉ có gạch ngang":5699.0893,"[TC07] Địa chỉ đủ ngắn nhưng hợp lệ":5791.7869,"[TC08] Địa chỉ có dấu phẩy và chấm":5623.1797,"[TC09] Địa chỉ hỗn hợp chữ số ký tự":5688.9141,"[TC10] Địa chỉ đúng 100 ký tự (đúng giới hạn)":5701.6307,"[TC11] Địa chỉ rỗng — phải báo lỗi":17944.0667,"[TC12] Địa chỉ toàn dấu cách":17352.3106,"[TC13] Địa chỉ 1 ký tự (quá ngắn)":17180.9025,"[TC14] Địa chỉ vượt 100 ký tự (giới hạn NVARCHAR(100))":17415.4099,"[TC15] Địa chỉ XSS script":17121.8128,"[TC16] Địa chỉ toàn ký tự đặc biệt":17168.3281,"[TC17] Địa chỉ toàn số":17226.7428,"[TC18] Địa chỉ chứa emoji":5260.4852,"[TC19] Địa chỉ SQL Injection":17274.6885,"[TC20] Địa chỉ chỉ tên tỉnh quá ngắn":17233.4415 };
+  </script>
+  <div class="row">
+      <div class="col-md-4 sysenv-container">
+      <div class="card">
+        <div class="card-header"><p>System/Environment</p></div>
+        <div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+          <thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Environment</td>
+              <td>localhost:44373</td>
+            </tr>
+            <tr>
+              <td>Browser</td>
+              <td>Chrome</td>
+            </tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  var statusGroup = {
+    parentCount: 20,
+    childCount: 0,
+    grandChildCount: 0,
+    eventsCount: 119,
+
+passParent:10,failParent:10,warningParent:0,skipParent:0,    
+passChild:0,failChild:0,warningChild:0,skipChild:0,infoChild:0,    
+passGrandChild:0,failGrandChild:0,warningGrandChild:0,skipGrandChild:0,infoGrandChild:0,    
+passEvents:10,failEvents:10,warningEvents:0,skipEvents:0,infoEvents:99,  };
+</script>
+
+    </div>
+   </div>
+  </div>
+ </div>
+ <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c439bdbc7bade3d85af3b90e9e69c30ebc87445f/spark/js/spark-script.js"></script>
+<script type='text/javascript'></script>
+</body>
+</html>

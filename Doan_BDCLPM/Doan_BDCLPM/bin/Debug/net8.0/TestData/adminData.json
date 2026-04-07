@@ -1,0 +1,335 @@
+﻿{
+  /* --- ADMIN: QUẢN LÝ SẢN PHẨM & ĐƠN HÀNG (TC61 - TC80) --- */
+  {
+    "Id": "TC61",
+    "Role": "Admin",
+    "Desc": "Admin đăng nhập thành công",
+    "HoTen": "",
+    "DiaChi": "",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "AdminPage"
+  },
+  {
+    "Id": "TC62",
+    "Role": "Admin",
+    "Desc": "Admin xem danh sách đơn hàng",
+    "HoTen": "",
+    "DiaChi": "",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "AdminPage"
+  },
+  {
+    "Id": "TC63",
+    "Role": "Admin",
+    "Desc": "Admin xác nhận đơn hàng mới",
+    "HoTen": "",
+    "DiaChi": "Order_Confirm",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC64",
+    "Role": "Admin",
+    "Desc": "Admin hủy đơn hàng của khách",
+    "HoTen": "",
+    "DiaChi": "Order_Cancel",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC65",
+    "Role": "Admin",
+    "Desc": "Admin thêm SP mới hợp lệ",
+    "HoTen": "Chó Husky",
+    "DiaChi": "Product_Add",
+    "SDT": "5000000",
+    "Mail": "husky.jpg",
+    "Payment": "10",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC66",
+    "Role": "Admin",
+    "Desc": "Admin thêm SP giá âm",
+    "HoTen": "Mèo Bug",
+    "DiaChi": "Product_Add",
+    "SDT": "-100",
+    "Mail": "bug.jpg",
+    "Payment": "10",
+    "Expect": "Error"
+  },
+  {
+    "Id": "TC67",
+    "Role": "Admin",
+    "Desc": "Admin thêm SP tên rỗng",
+    "HoTen": "",
+    "DiaChi": "Product_Add",
+    "SDT": "1000",
+    "Mail": "test.jpg",
+    "Payment": "10",
+    "Expect": "Error"
+  },
+  {
+    "Id": "TC68",
+    "Role": "Admin",
+    "Desc": "Admin sửa giá SP",
+    "HoTen": "Husky",
+    "DiaChi": "Product_Edit",
+    "SDT": "6000000",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC69",
+    "Role": "Admin",
+    "Desc": "Admin xóa SP đang bán",
+    "HoTen": "",
+    "DiaChi": "Product_Delete",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC70",
+    "Role": "Admin",
+    "Desc": "Admin cập nhật kho thành 0",
+    "HoTen": "",
+    "DiaChi": "Product_Stock",
+    "SDT": "0",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC71",
+    "Role": "Admin",
+    "Desc": "Admin tìm đơn hàng theo mã",
+    "HoTen": "",
+    "DiaChi": "Search_Order",
+    "SDT": "DH123",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC72",
+    "Role": "Admin",
+    "Desc": "Admin tìm đơn hàng không tồn tại",
+    "HoTen": "",
+    "DiaChi": "Search_Order",
+    "SDT": "XXXXX",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "EmptyResult"
+  },
+  {
+    "Id": "TC73",
+    "Role": "Admin",
+    "Desc": "Admin lọc đơn hàng Đã Giao",
+    "HoTen": "",
+    "DiaChi": "Filter_Order",
+    "SDT": "Delivered",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC74",
+    "Role": "Admin",
+    "Desc": "Admin xuất báo cáo doanh thu",
+    "HoTen": "",
+    "DiaChi": "Report",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC75",
+    "Role": "Admin",
+    "Desc": "Admin xem chi tiết khách hàng",
+    "HoTen": "",
+    "DiaChi": "User_View",
+    "SDT": "User01",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC76",
+    "Role": "Admin",
+    "Desc": "Admin đổi mật khẩu",
+    "HoTen": "",
+    "DiaChi": "Profile",
+    "SDT": "newpass123",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC77",
+    "Role": "Admin",
+    "Desc": "Admin khóa tài khoản khách",
+    "HoTen": "",
+    "DiaChi": "User_Lock",
+    "SDT": "User01",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC78",
+    "Role": "Admin",
+    "Desc": "Admin mở khóa tài khoản khách",
+    "HoTen": "",
+    "DiaChi": "User_Unlock",
+    "SDT": "User01",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC79",
+    "Role": "Admin",
+    "Desc": "Admin thêm danh mục SP mới",
+    "HoTen": "Đồ chơi Pet",
+    "DiaChi": "Category_Add",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC80",
+    "Role": "Admin",
+    "Desc": "Admin xóa danh mục đang có SP",
+    "HoTen": "",
+    "DiaChi": "Category_Delete",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Error"
+  },
+
+  /* --- ADMIN: LOGIC KHO & HỆ THỐNG (TC81 - TC90) --- */
+  {
+    "Id": "TC81",
+    "Role": "Admin",
+    "Desc": "Admin cập nhật ảnh SP lỗi",
+    "HoTen": "",
+    "DiaChi": "Product_Edit",
+    "SDT": "",
+    "Mail": "not_an_image.txt",
+    "Payment": "",
+    "Expect": "Error"
+  },
+  {
+    "Id": "TC82",
+    "Role": "Admin",
+    "Desc": "Admin sửa đơn giá cực lớn",
+    "HoTen": "",
+    "DiaChi": "Product_Edit",
+    "SDT": "9999999999",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC83",
+    "Role": "Admin",
+    "Desc": "Admin xem log hoạt động",
+    "HoTen": "",
+    "DiaChi": "System_Log",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC84",
+    "Role": "Admin",
+    "Desc": "Admin cấu hình phí ship",
+    "HoTen": "",
+    "DiaChi": "Config",
+    "SDT": "30000",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC85",
+    "Role": "Admin",
+    "Desc": "Admin sửa thông tin cửa hàng",
+    "HoTen": "Pet Shop Pro",
+    "DiaChi": "Config",
+    "SDT": "090",
+    "Mail": "pro@pet.vn",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC86",
+    "Role": "Admin",
+    "Desc": "Admin đăng xuất",
+    "HoTen": "",
+    "DiaChi": "Logout",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "LoginRedirect"
+  },
+  {
+    "Id": "TC87",
+    "Role": "Admin",
+    "Desc": "Admin truy cập khi mất mạng",
+    "HoTen": "",
+    "DiaChi": "Admin",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Error"
+  },
+  {
+    "Id": "TC88",
+    "Role": "Admin",
+    "Desc": "Admin nhập mã giảm giá cho khách",
+    "HoTen": "",
+    "DiaChi": "Coupon_Create",
+    "SDT": "GIAM50",
+    "Mail": "50%",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC89",
+    "Role": "Admin",
+    "Desc": "Admin xem tồn kho thấp",
+    "HoTen": "",
+    "DiaChi": "Stock_Alert",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC90",
+    "Role": "Admin",
+    "Desc": "Admin sửa email chính mình",
+    "HoTen": "",
+    "DiaChi": "Profile",
+    "SDT": "",
+    "Mail": "admin_new@pet.vn",
+    "Payment": "",
+    "Expect": "Success"
+  }
+}

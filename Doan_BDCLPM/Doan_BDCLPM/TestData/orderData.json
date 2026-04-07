@@ -1,0 +1,324 @@
+﻿{
+  "TestScenarios": [
+    {
+      "Id": "TC01",
+      "Role": "User",
+      "Desc": "Đặt hàng COD chuẩn",
+      "DiaChi": "123 Quận 1, HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC02",
+      "Role": "User",
+      "Desc": "Đặt hàng chuyển khoản chuẩn",
+      "DiaChi": "456 Bình Thạnh, HCM",
+      "Payment": "2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC03",
+      "Role": "User",
+      "Desc": "Địa chỉ có dấu tiếng Việt",
+      "DiaChi": "Đường Võ Văn Kiệt, P. Cầu Kho",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC04",
+      "Role": "User",
+      "Desc": "Địa chỉ dài gần 100 ký tự",
+      "DiaChi": "To 10 Ap 5 Xa Tan Kien Huyen Binh Chanh Thanh Pho Ho Chi Minh VN",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC05",
+      "Role": "User",
+      "Desc": "Địa chỉ có số nhà xuyệt /",
+      "DiaChi": "123/45/6 Đường số 7, Q1",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC06",
+      "Role": "User",
+      "Desc": "Địa chỉ có gạch ngang",
+      "DiaChi": "12-14 Nguyễn Huệ, Q1, HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC07",
+      "Role": "User",
+      "Desc": "Địa chỉ ngắn hợp lệ",
+      "DiaChi": "99 Quận 7 HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC08",
+      "Role": "User",
+      "Desc": "Địa chỉ có dấu phẩy và chấm",
+      "DiaChi": "Số 5, Đường 3/2, P.10, Q.10",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC09",
+      "Role": "User",
+      "Desc": "Địa chỉ hỗn hợp chữ số ký tự",
+      "DiaChi": "Tầng 3, Tòa nhà ABC, 100 Lê Lợi",
+      "Payment": "2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC10",
+      "Role": "User",
+      "Desc": "Địa chỉ đúng 100 ký tự",
+      "DiaChi": "123 Duong Nguyen Hue Quan 1 Thanh Pho Ho Chi Minh Viet Nam Dia Chi Day",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC11",
+      "Role": "User",
+      "Desc": "Địa chỉ rỗng — web không chặn",
+      "DiaChi": "",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC12",
+      "Role": "User",
+      "Desc": "Địa chỉ toàn dấu cách — web không chặn",
+      "DiaChi": "     ",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC13",
+      "Role": "User",
+      "Desc": "Địa chỉ 1 ký tự — web không chặn",
+      "DiaChi": "H",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC14",
+      "Role": "User",
+      "Desc": "Địa chỉ vượt 100 ký tự",
+      "DiaChi": "AAAAABBBBBCCCCCDDDDDEEEEEAAAAABBBBBCCCCCDDDDDEEEEEAAAAABBBBBCCCCCDDDDDEEEEEAAAAABBBBBCCCCCDDDDDEEEEE11",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC15",
+      "Role": "User",
+      "Desc": "Địa chỉ XSS script — Razor encode",
+      "DiaChi": "<script>alert(1)</script>",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC16",
+      "Role": "User",
+      "Desc": "Địa chỉ toàn ký tự đặc biệt",
+      "DiaChi": "!@#$%^&*()",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC17",
+      "Role": "User",
+      "Desc": "Địa chỉ toàn số",
+      "DiaChi": "123456789",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC18",
+      "Role": "User",
+      "Desc": "Địa chỉ chứa emoji",
+      "DiaChi": "123 Q1 😊",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC19",
+      "Role": "User",
+      "Desc": "SQL Injection — EF parameterized query an toàn",
+      "DiaChi": "' OR '1'='1",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC20",
+      "Role": "User",
+      "Desc": "Địa chỉ quá ngắn — web không chặn",
+      "DiaChi": "HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC21",
+      "Role": "User",
+      "Desc": "Đặt COD địa chỉ đầy đủ số nhà",
+      "DiaChi": "333 Lê Văn Sỹ, Q3, HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC22",
+      "Role": "User",
+      "Desc": "Đặt chuyển khoản địa chỉ đầy đủ",
+      "DiaChi": "444 Đinh Tiên Hoàng, Bình Thạnh",
+      "Payment": "2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC23",
+      "Role": "User",
+      "Desc": "Địa chỉ có số nhà và tên đường đầy đủ",
+      "DiaChi": "28 Nguyễn Đình Chiểu, P6, Q3, HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC24",
+      "Role": "User",
+      "Desc": "Địa chỉ có ký tự ngoặc đơn",
+      "DiaChi": "Khu dân cư (KDC) Trung Sơn, BT",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC25",
+      "Role": "User",
+      "Desc": "Địa chỉ có chữ số La Mã",
+      "DiaChi": "Phường IV, Quận V, HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC26",
+      "Role": "User",
+      "Desc": "Địa chỉ chữ hoa toàn bộ",
+      "DiaChi": "123 NGUYEN HUE QUAN 1 HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC27",
+      "Role": "User",
+      "Desc": "Địa chỉ chữ thường toàn bộ",
+      "DiaChi": "123 nguyen hue quan 1 hcm",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC28",
+      "Role": "User",
+      "Desc": "Địa chỉ có dấu chấm hỏi",
+      "DiaChi": "123 Đường A, Khu B, Q.C",
+      "Payment": "2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC29",
+      "Role": "User",
+      "Desc": "Địa chỉ có khoảng cách đôi",
+      "DiaChi": "123  Quận  1  HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC30",
+      "Role": "User",
+      "Desc": "Địa chỉ đầy đủ phường quận",
+      "DiaChi": "999 Nguyễn Trãi, P9, Q5, HCM",
+      "Payment": "2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC31",
+      "Role": "User",
+      "Desc": "Đặt hàng COD lần 2 liên tiếp",
+      "DiaChi": "11 Lý Thường Kiệt, Q10, HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC32",
+      "Role": "User",
+      "Desc": "Đặt hàng chuyển khoản lần 2 liên tiếp",
+      "DiaChi": "22 Trần Hưng Đạo, Q1, HCM",
+      "Payment": "2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC33",
+      "Role": "User",
+      "Desc": "Địa chỉ có tên quận dạng số (Q.1)",
+      "DiaChi": "55 Pasteur, Q.1, HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC34",
+      "Role": "User",
+      "Desc": "Địa chỉ có tên tỉnh thành phố đầy đủ",
+      "DiaChi": "10 Hùng Vương, TP. Cần Thơ",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC35",
+      "Role": "User",
+      "Desc": "Địa chỉ có ký tự ampersand &",
+      "DiaChi": "Ngã tư Bình & Phước, Q12",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC36",
+      "Role": "User",
+      "Desc": "Địa chỉ có tên đường bằng số",
+      "DiaChi": "Đường số 12, KDC Tân Tạo, Bình Tân",
+      "Payment": "2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC37",
+      "Role": "User",
+      "Desc": "Địa chỉ có chứa chữ hoa và thường hỗn hợp",
+      "DiaChi": "77B Trường Chinh, Tân Bình, HCM",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC38",
+      "Role": "User",
+      "Desc": "Địa chỉ miền Bắc có tên phố dài",
+      "DiaChi": "15 Nguyễn Chí Thanh, Đống Đa, Hà Nội",
+      "Payment": "1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC39",
+      "Role": "User",
+      "Desc": "Địa chỉ miền Trung",
+      "DiaChi": "20 Bạch Đằng, Hải Châu, Đà Nẵng",
+      "Payment": "2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "TC40",
+      "Role": "User",
+      "Desc": "Địa chỉ có số tầng và tên tòa nhà",
+      "DiaChi": "Tầng 5, Tòa nhà Viettel, 285 Cách Mạng Tháng 8",
+      "Payment": "1",
+      "Expect": "Success"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+﻿{
+  /* --- SECURITY & PERFORMANCE (TC91 - TC100) --- */
+  {
+    "Id": "TC91",
+    "Role": "User",
+    "Desc": "User vào link Admin Dashboard",
+    "HoTen": "",
+    "DiaChi": "/Admin/Index",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Redirect"
+  },
+  {
+    "Id": "TC92",
+    "Role": "User",
+    "Desc": "User vào link Xóa Sản Phẩm",
+    "HoTen": "",
+    "DiaChi": "/Admin/Product/Delete/1",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Redirect"
+  },
+  {
+    "Id": "TC93",
+    "Role": "None",
+    "Desc": "Chưa login vào Giỏ Hàng",
+    "HoTen": "",
+    "DiaChi": "/GioHang/Index",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC94",
+    "Role": "None",
+    "Desc": "Chưa login vào Thanh Toán",
+    "HoTen": "",
+    "DiaChi": "/GioHang/ThanhToan",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "LoginRedirect"
+  },
+  {
+    "Id": "TC95",
+    "Role": "User",
+    "Desc": "Thử SQL Injection vào ô Search",
+    "HoTen": "' OR 1=1 --",
+    "DiaChi": "Search",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Error"
+  },
+  {
+    "Id": "TC96",
+    "Role": "User",
+    "Desc": "Thử XSS vào ô Địa chỉ",
+    "HoTen": "<img src=x onerror=alert(1)>",
+    "DiaChi": "Checkout",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Error"
+  },
+  {
+    "Id": "TC97",
+    "Role": "User",
+    "Desc": "Thời gian load trang chủ < 2s",
+    "HoTen": "",
+    "DiaChi": "Home",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC98",
+    "Role": "User",
+    "Desc": "Thời gian load thanh toán < 3s",
+    "HoTen": "",
+    "DiaChi": "Checkout",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC99",
+    "Role": "User",
+    "Desc": "Responsive: Kiểm tra trên Mobile",
+    "HoTen": "",
+    "DiaChi": "Home",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  },
+  {
+    "Id": "TC100",
+    "Role": "Admin",
+    "Desc": "Kiểm tra Backup dữ liệu",
+    "HoTen": "",
+    "DiaChi": "Backup",
+    "SDT": "",
+    "Mail": "",
+    "Payment": "",
+    "Expect": "Success"
+  }
+}

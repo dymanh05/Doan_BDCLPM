@@ -1,0 +1,26 @@
+﻿{
+  "validAdmin": {
+    "email": "mh@gmail.com",
+    "password": "123456"
+  },
+  "validUser": {
+    "email": "nguyenvana@gmail.com",
+    "password": "123456"
+  },
+  "invalidPassword": {
+    "email": "mh@gmail.com",
+    "password": "saimatkhau"
+  },
+  "invalidEmail": {
+    "email": "khongtontai@gmail.com",
+    "password": "123456"
+  },
+  "emptyEmail": {
+    "email": "",
+    "password": "123456"
+  },
+  "emptyPassword": {
+    "email": "mh@gmail.com",
+    "password": ""
+  }
+}

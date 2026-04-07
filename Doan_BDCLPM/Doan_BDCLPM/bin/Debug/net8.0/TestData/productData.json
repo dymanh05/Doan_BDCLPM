@@ -1,0 +1,64 @@
+﻿{
+  "TestScenarios": [
+    {
+      "Id": "PD01",
+      "Role": "User",
+      "Desc": "User xem danh sách sản phẩm thành công",
+      "Expect": "Success"
+    },
+    {
+      "Id": "PD02",
+      "Role": "User",
+      "Desc": "User xem chi tiết sản phẩm MaSP=1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "PD03",
+      "Role": "User",
+      "Desc": "User xem chi tiết sản phẩm MaSP=2",
+      "Expect": "Success"
+    },
+    {
+      "Id": "PD04",
+      "Role": "User",
+      "Desc": "User xem chi tiết sản phẩm MaSP=3",
+      "Expect": "Success"
+    },
+    {
+      "Id": "PD05",
+      "Role": "Admin",
+      "Desc": "Admin xem danh sách sản phẩm",
+      "Expect": "Success"
+    },
+    {
+      "Id": "PD06",
+      "Role": "Admin",
+      "Desc": "Admin xem chi tiết sản phẩm MaSP=1",
+      "Expect": "Success"
+    },
+    {
+      "Id": "PD07",
+      "Role": "User",
+      "Desc": "User xem trang chủ có danh sách sản phẩm",
+      "Expect": "Success"
+    },
+    {
+      "Id": "PD08",
+      "Role": "User",
+      "Desc": "User xem sản phẩm không tồn tại MaSP=999",
+      "Expect": "Error"
+    },
+    {
+      "Id": "PD09",
+      "Role": "User",
+      "Desc": "Chưa đăng nhập xem danh sách sản phẩm",
+      "Expect": "Success"
+    },
+    {
+      "Id": "PD10",
+      "Role": "Admin",
+      "Desc": "Admin xem chi tiết sản phẩm MaSP=2",
+      "Expect": "Success"
+    }
+  ]
+}
